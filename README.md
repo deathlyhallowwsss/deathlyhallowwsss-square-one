@@ -114,3 +114,16 @@ Place the competition-provided files in the data directory:
 Execute the notebook sequentially from the first cell.
 
 The competition datasets are excluded from version control.
+## Task 2 — Chess Bot
+
+The optional chess bot implements Minimax search with
+alpha-beta pruning, iterative deepening and a
+time-controlled positional evaluation function.
+
+The evaluation combines material balance, piece
+centralization, pawn advancement and king safety.
+
+The bot operates offline using python-chess.
+
+Implementation details are available in
+[Task 2 README](task2/README.md).
